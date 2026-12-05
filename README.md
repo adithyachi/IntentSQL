@@ -2,7 +2,7 @@
 
 > **An AI-powered, schema-aware Natural Language to SQL agent that translates business questions into validated SQL and queries live relational data.**
 
-🌐 **[Try the Live Demo →](https://adithya-chiruvolu-intentsql.jollyocean-48e21c96.canadacentral.azurecontainerapps.io/)**
+🌐 **[Try the Live Demo →](https://www.intentsql.adithyachiruvolu.com/)**
 
 ---
 
